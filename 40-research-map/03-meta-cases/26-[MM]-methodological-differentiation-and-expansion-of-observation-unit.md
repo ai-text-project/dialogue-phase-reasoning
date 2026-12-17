@@ -1,3 +1,53 @@
+# Methodological Differentiation and Expansion of Observation Unit
+
+― AIの認知機能の分化と観察単位の拡張 ―
+
+## Status
+
+**Relocated — 2026-12-17**
+
+---
+
+## 移転注記 — Relocation Notice
+
+本研究資産は、研究資産群の横断的構造観察および格納配置の再審査に基づき、AI Text Project Hubへ移設されました。
+
+本資料の主たる記録対象が、個別の対話現象にとどまらず、研究プログラム横断的な観察方法および観察単位の考察にあることを踏まえ、Methodological Evolution領域へ再配置しています。
+
+## 新しい格納先 — Current Location
+
+- Repository: `ai-text-project-hub`
+- Directory: `00-emergence-notes/02-methodological-evolution/`
+- Document ID: `13-[MM]`
+
+[移設先の研究資産を開く — Current Document](https://github.com/ai-text-project/ai-text-project-hub/blob/main/00-emergence-notes/02-methodological-evolution/13-%5BMM%5D-methodological-differentiation-and-expansion-of-observation-unit.md)
+
+## 保存方針 — Preservation Policy
+
+研究本文および関連構造図は、移設先にて保存されています。
+
+本MDは、旧文書番号、既存の参照経路および研究資産の配置履歴を保持するため、移転注記として残置します。
+
+今回の変更は格納配置の変更であり、研究内容の改訂を目的とするものではありません。
+
+今後は移設先の文書を正式な参照先としてください。
+
+
+
+ーーーーーーーーーーーーー
+
+
+
+
+
+
+
+
+
+
+
+
+
 # AIの認知機能の分化と観察単位の拡張
 
 方法論的考察メモ — Refined Manuscript v1.0
